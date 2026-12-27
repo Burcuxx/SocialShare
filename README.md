@@ -66,9 +66,9 @@ A video can be sent right away or scheduled for a date and time. The app sends i
 
 A background worker starts with the server (`src/instrumentation.ts`) and processes jobs one at a time from the `jobs` table. You upload a video once (title + description) and pick the platforms; each platform gets its own job. Failed attempts are retried up to 3 times; after that the job shows a manual retry button. Jobs interrupted by a shutdown resume on the next start. The uploaded file stays in `tmp/` until every job for it is done.
 
-## Live demo
+## Demo
 
-A browser-only demo with sample data runs at **https://burcuxx.github.io/SocialShare/**. It reuses the app's real styles, translations and UI components; accounts, uploads and the send queue are simulated in memory, so nothing is connected or uploaded. Source: [`demo/`](demo/). It is deployed by `.github/workflows/demo.yml` on every push to `main`.
+A browser-only demo with sample data is in [`demo/`](demo/). It reuses the app's real styles, translations and UI components; accounts, uploads and the send queue are simulated in memory, so nothing is connected or uploaded. Run it with:
 
 ```bash
 cd demo && npm install && npm run dev
